@@ -1,8 +1,11 @@
 import type { NextConfig } from "next";
 
+const cacheComponentsEnabled =
+  process.env.OPENNEXT_CLOUDFLARE_BUILD !== "true";
+
 const nextConfig: NextConfig = {
-  cacheComponents: true,
-  partialPrefetching: true,
+  cacheComponents: cacheComponentsEnabled,
+  partialPrefetching: cacheComponentsEnabled,
   turbopack: {
     root: process.cwd(),
     rules: {

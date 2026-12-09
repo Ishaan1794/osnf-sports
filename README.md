@@ -19,6 +19,19 @@ npm run build
 npm run check:sources
 ```
 
+## Cloudflare Workers
+
+The current deployment is available at [osnf-sports.osnf-sports.workers.dev](https://osnf-sports.osnf-sports.workers.dev).
+
+Authenticate Wrangler once with `npx wrangler login`, then use:
+
+```bash
+npm run preview
+npm run deploy
+```
+
+Cloudflare builds disable Next.js Cache Components because they currently hang in the Workers runtime. Regular `npm run build` keeps the project's existing cache settings. Cloudflare recommends using a custom domain or Workers route rather than `workers.dev` for business-critical production traffic.
+
 Regenerate the downloadable licensing notice after changing source metadata:
 
 ```bash
@@ -27,37 +40,7 @@ npm run legal:pdf
 
 Only competitions with a verified commercial-use source are enabled. Other competitions are shown as unavailable; the app never fabricates events. Review [SOURCES.md](./SOURCES.md) for provider coverage and terms.
 
-## Getting Started
-
-First, run the development server:
-
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
-
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
-
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
-
 ## Learn More
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- [Next.js documentation](https://nextjs.org/docs)
+- [Cloudflare Workers documentation](https://developers.cloudflare.com/workers/)
