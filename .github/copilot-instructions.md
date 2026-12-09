@@ -14,7 +14,7 @@
 - Keep keys only in `.env.local`, which must remain git-ignored. Commit `.env.example` with a sign-up comment for every key.
 - Store times in UTC, display them in the user's local timezone, and group events by local date.
 - Use official broadcaster links only; do not link unofficial streams.
-- Track source licensing, terms, attribution, and commercial-use status. Mark undocumented ESPN endpoints as `unclear` and note that they are unofficial and must be replaced before commercial launch.
+- Track source licensing, terms, attribution, and commercial-use status. Use only documented sources with permission for the intended deployment.
 
 ## UI
 

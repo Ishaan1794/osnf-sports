@@ -1,0 +1,131 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 612 792] /Resources << /Font << /F1 4 0 R >> >> /Contents 5 0 R >>
+endobj
+4 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+5 0 obj
+<< /Length 2451 >>
+stream
+BT
+/F1 10 Tf
+50 750 Td
+14 TL
+(OSNF - Data Sources and Legal Information) Tj
+T*
+(Generated: 2026-12-09) Tj
+T*
+() Tj
+T*
+(Active source) Tj
+T*
+(OpenLigaDB - https://api.openligadb.de) Tj
+T*
+(Data license: https://www.openligadb.de/en/license) Tj
+T*
+(API terms: https://www.openligadb.de/en/terms-of-use) Tj
+T*
+(Authoritative German pages: https://www.openligadb.de/lizenz and) Tj
+T*
+(https://www.openligadb.de/nutzungsbedingungen) Tj
+T*
+(ODbL 1.0 text: https://opendatacommons.org/licenses/odbl/1-0/) Tj
+T*
+(The ODbL 1.0 data license permits commercial use with attribution and share-alike) Tj
+T*
+(obligations for publicly distributed modified databases. API access is currently free) Tj
+T*
+(without registration; its access terms may change.) Tj
+T*
+() Tj
+T*
+(Attribution) Tj
+T*
+(Data from OpenLigaDB \(www.openligadb.de\), licensed under ODbL 1.0) Tj
+T*
+(This attribution is shown in the website footer and on the resources page.) Tj
+T*
+() Tj
+T*
+(API use) Tj
+T*
+(API access is currently free and registration-free; its terms may change.) Tj
+T*
+(This app retrieves data centrally, caches schedules for six hours, and) Tj
+T*
+(uses a User-Agent with the app name and operator contact:) Tj
+T*
+(OSNF Sports/1.0 \(+mailto:contactosnfhere@gmail.com\)) Tj
+T*
+(The adapter enforces at least 60 seconds between requests per competition.) Tj
+T*
+() Tj
+T*
+(Configured football competitions) Tj
+T*
+(- Premier League) Tj
+T*
+(- Bundesliga) Tj
+T*
+(- UEFA Champions League) Tj
+T*
+(- FIFA World Cup) Tj
+T*
+(- UEFA Europa League) Tj
+T*
+() Tj
+T*
+(Rights and sharing) Tj
+T*
+(ODbL 1.0 permits commercial use with attribution. A publicly distributed) Tj
+T*
+(modified database must remain under ODbL 1.0. Normalized event data made) Tj
+T*
+(available by this app is offered under ODbL 1.0 where it is a modified) Tj
+T*
+(database; the license does not apply to the app's code.) Tj
+T*
+(The data license does not grant rights to club names, trademarks, crests,) Tj
+T*
+(logos, or externally hosted images. This app does not embed provider team) Tj
+T*
+(images. Check separate rights before commercial publication.) Tj
+T*
+() Tj
+T*
+(No provider is currently configured for: cricket, motorsport.) Tj
+T*
+(Events for unavailable competitions are not invented or substituted.) Tj
+T*
+(Provider records are community-entered and may be incomplete or delayed.) Tj
+T*
+() Tj
+T*
+(Contact: contactosnfhere@gmail.com) Tj
+T*
+(Made by OSNF) Tj
+T*
+(Informational summary only; not legal advice.) Tj
+ET
+endstream
+endobj
+xref
+0 6
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000241 00000 n 
+0000000311 00000 n 
+trailer
+<< /Size 6 /Root 1 0 R >>
+startxref
+2814
+%%EOF

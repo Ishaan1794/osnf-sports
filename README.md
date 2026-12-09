@@ -1,4 +1,31 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# OSNF Sports
+
+A server-rendered sports schedule and results app. Its only active data provider is OpenLigaDB, whose sports data is licensed under ODbL 1.0 for commercial use with attribution and applicable share-alike obligations.
+
+Visit `/resources` for the active provider, license, attribution, and downloadable [legal.pdf](./public/legal.pdf). The site footer also contains the provider attribution and OSNF contact details.
+
+## Development
+
+```bash
+npm install
+npm run dev
+```
+
+## Verification
+
+```bash
+npm run lint
+npm run build
+npm run check:sources
+```
+
+Regenerate the downloadable licensing notice after changing source metadata:
+
+```bash
+npm run legal:pdf
+```
+
+Only competitions with a verified commercial-use source are enabled. Other competitions are shown as unavailable; the app never fabricates events. Review [SOURCES.md](./SOURCES.md) for provider coverage and terms.
 
 ## Getting Started
 
